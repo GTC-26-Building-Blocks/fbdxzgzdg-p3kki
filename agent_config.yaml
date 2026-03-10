@@ -1,0 +1,13 @@
+mcp_servers:
+  linear:
+    headers:
+      Authorization: Bearer $LINEAR_API_KEY
+    transport: streamable_http
+    url: https://mcp.linear.app/mcp
+model:
+  api_key: $LITELLM_KEY
+  name: nvidia/nemotron-3-super-120b-a12b
+  temperature: 0.5
+  url: https://litellm.apps.inference-tme.nvidia.com/v1
+system_prompt: You are a helpful assistant
+tool_prompt_hints: {}
